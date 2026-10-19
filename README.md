@@ -1,6 +1,6 @@
 # 👋 Hey there! I'm Kevin Peluchon
 
-An incoming unversity student passionate about coding, problem-solving, and building cool projects. I enjoy exploring **machine learning, robotics, and app development**, and I'm always looking for ways to push my coding skills further!
+A university student passionate about coding, problem-solving, and building cool projects. I enjoy exploring **machine learning, robotics, and app development**, and I'm always looking for ways to push my coding skills further!
 
 ## Projects
 
